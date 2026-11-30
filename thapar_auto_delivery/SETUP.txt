@@ -1,0 +1,17 @@
+THAPAR AUTO - SETUP
+
+1) BACKEND  (folder: backend_additions)
+   npm install
+   node server.js
+   -> should print "Campus stops synced (20 active)" and "API running on port 3000"
+
+2) APP  (folder: thapar_auto_app)
+   flutter pub get
+   flutter run          (or: flutter run -d chrome)
+
+Notes
+- thapar_auto.db already contains your existing students/drivers/bookings.
+- Stop order is set in backend_additions/db.js (STOPS array). Edit it to match
+  your real route, then restart the server.
+- Driver QR images were not in the original zip, so older drivers will show
+  "Could not load QR code" until they re-register.

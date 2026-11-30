@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "816885099598",
+    "project_id": "thapar-auto-app",
+    "storage_bucket": "thapar-auto-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816885099598:android:332192b2f980a4b744a71f",
+        "android_client_info": {
+          "package_name": "com.example.thapar_auto_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816885099598-6am83hmr1bpr05jo32jhovii1dvstdg6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.thapar_auto_app",
+            "certificate_hash": "d16d6bb81d2c83801bc78f808d1dfd7f44ca825f"
+          }
+        },
+        {
+          "client_id": "816885099598-3r8gngraicf0s2b4ema91grjvlf25b23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYwhJDPJXWSmMiR5aTSe220n2Co0lAmGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816885099598-3r8gngraicf0s2b4ema91grjvlf25b23.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "816885099598-sa1shepdi024hv21psq2mijanrgboqf0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.thaparAutoApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

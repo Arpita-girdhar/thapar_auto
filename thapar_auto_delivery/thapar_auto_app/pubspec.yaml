@@ -1,0 +1,40 @@
+name: thapar_auto_app
+description: Thapar campus auto-booking app for students and drivers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  http: ^1.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Local session persistence (keep the student/driver logged in)
+  shared_preferences: ^2.3.2
+
+  # Auth — see README.md "Firebase setup" before running.
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+
+  # Picking the driver's UPI QR code image at registration
+  image_picker: ^1.1.2
+
+  # Nice-to-have UI polish
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
